@@ -1,0 +1,40 @@
+sources:
+- repo: https://github.com/DietrichGebert/ponytail.git
+  ref: c01848810e995f356b91dfcf5d1d24fa8c5dda67
+  paths:
+  - path: skills/ponytail
+- repo: https://github.com/mattpocock/skills.git
+  ref: d65391149dbb5fe76478e76fa8d5122b2aa5a70e
+  paths:
+  - path: skills/engineering/ask-matt
+  - path: skills/engineering/code-review
+  - path: skills/engineering/codebase-design
+  - path: skills/engineering/diagnosing-bugs
+  - path: skills/engineering/domain-modeling
+  - path: skills/productivity/grill-me
+  - path: skills/engineering/grill-with-docs
+  - path: skills/productivity/grilling
+  - path: skills/productivity/handoff
+  - path: skills/engineering/implement
+  - path: skills/engineering/implement-spec
+  - path: skills/engineering/improve-codebase-architecture
+  - path: skills/in-progress/loop-me
+  - path: skills/engineering/pr
+  - path: skills/engineering/prototype
+  - path: skills/engineering/research
+  - path: skills/engineering/retro
+  - path: skills/misc/scaffold-exercises
+  - path: skills/engineering/setup-matt-pocock-skills
+  - path: skills/misc/setup-pre-commit
+  - path: skills/engineering/tdd
+  - path: skills/productivity/teach
+  - path: skills/productivity/to-questionnaire
+  - path: skills/engineering/to-spec
+  - path: skills/engineering/to-tickets
+  - path: skills/engineering/triage
+  - path: skills/productivity/wait-what
+  - path: skills/engineering/wayfinder
+  - path: skills/engineering/wizard
+  - path: skills/productivity/writing-for-agents
+  - path: skills/in-progress/writing-fragments
+  - path: skills/in-progress/writing-shape

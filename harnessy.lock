@@ -1,0 +1,42 @@
+sources:
+- repo: https://github.com/DietrichGebert/ponytail.git
+  ref: c01848810e995f356b91dfcf5d1d24fa8c5dda67
+  commit: c01848810e995f356b91dfcf5d1d24fa8c5dda67
+  paths:
+    skills/ponytail: sha256:beba15f1968ee39df81496285eadaad0c79640bb7bb928610fe1cebf2c2349b0
+- repo: https://github.com/mattpocock/skills.git
+  ref: d65391149dbb5fe76478e76fa8d5122b2aa5a70e
+  commit: d65391149dbb5fe76478e76fa8d5122b2aa5a70e
+  paths:
+    skills/engineering/ask-matt: sha256:3ca7071832fdc0024925dc0cf9d5d83fab77e9e5430f3d49d9d1f0629c5d4944
+    skills/engineering/code-review: sha256:66969255da1706fc3b022e459701afbd355baede580dd0f3be04c59918cba6fd
+    skills/engineering/codebase-design: sha256:b094537193cf258b5848780e194763841376cbe72dc79956a2bdd61b9174b1bc
+    skills/engineering/diagnosing-bugs: sha256:262327ed7123b83bce0cad0cc32923e8156ad2c89549a4821f823349882eda5f
+    skills/engineering/domain-modeling: sha256:d9170e9cfed60ea2aebe17a84c0a030051cc731ce3ae12deac59cc3054af64ab
+    skills/engineering/grill-with-docs: sha256:332908feb766d10b0f02daac2ea01571025e02f47f5169bb6eac7988df67130d
+    skills/engineering/implement: sha256:8e1ee453135816afa89cf09d13b4d4e31dfdd85851cbebb60cdaf45514cafae8
+    skills/engineering/implement-spec: sha256:3a295c3ab7ede666517c0a0ec3e79296db1da60ccdf0228bacd30bd0065c24a6
+    skills/engineering/improve-codebase-architecture: sha256:06c2caa23e3172c3e91d7374f4d06177f3b23c12cc861353ff3d31deb1f3c4a5
+    skills/engineering/pr: sha256:c6f7f8440081eac990607c75d5c6adec3c2bc55ff5cabf0fb150c91367cd474e
+    skills/engineering/prototype: sha256:e6b25362b8c42d93eafe2894675aeaceeea42648483580616be31b86209254be
+    skills/engineering/research: sha256:a97c2e1804d21eb165db02a2830cf1f9c24714e50b83a00b300f46aeaea0bc01
+    skills/engineering/retro: sha256:6979a1cb4842f28c07a8e94b31197b9797d71e60cb9231a0ff568d17416fb5a3
+    skills/engineering/setup-matt-pocock-skills: sha256:6b3f850b8f36ca5e5de8e45f70bad0f18f61f4e9527b9f7f5ed3dde80adcc135
+    skills/engineering/tdd: sha256:18f5ed2ed62a87c78917c4f185cd73bf68e3d87915b4bc53e7f4311529a6a15a
+    skills/engineering/to-spec: sha256:7d27147e870af80d79cffbc8662be8beab133e82c1d5263df1700247aefda970
+    skills/engineering/to-tickets: sha256:04f4e1973ce457a845ff059aed1f7a988f2db53c1483db40401bd324dd158ed7
+    skills/engineering/triage: sha256:f3eba90e23d8d5a0fd1a412e45b671add7ea39db79fabb20b75a84302cba9ea6
+    skills/engineering/wayfinder: sha256:e413a5453f4bdc6115a200d13d940e4b53f7d8e7e6b24cb5bcdab91549a682da
+    skills/engineering/wizard: sha256:a53af69dcc41007393ef0467796fd61c7412dd2fc11189cbad5999c39d0653fe
+    skills/in-progress/loop-me: sha256:f4e61e57f6ddc688dea353b46a283ca59e4ef69c0485085c143035cde37ed569
+    skills/in-progress/writing-fragments: sha256:c56a472d401a1d785f876ff574225df24f45abd4aee178db0e69c560ca778512
+    skills/in-progress/writing-shape: sha256:5ddc64d2a41447f3361382faa7c5c8c1a3827104a4fb256db0b86340a1bafa7c
+    skills/misc/scaffold-exercises: sha256:0a0dce3b8ed84e1b90c6b541e2ee0b680844149d8e98d4bc0750197d8d1bfce4
+    skills/misc/setup-pre-commit: sha256:63f3d7fed0b3f61906dc8f968a27780fb47dc9b8b571faa1ba72cfe96331e34e
+    skills/productivity/grill-me: sha256:8661e3af658cdea710f3b888fed7c396672234490a4faa3b348035406ce420ce
+    skills/productivity/grilling: sha256:a19963f9fea7ac5d8416945c5f499c226934ac881db6f20d20e67082cbfb4fb2
+    skills/productivity/handoff: sha256:045896a70aee62328359853f650caced8be6741d8e438a923305ce3f35d9ab9c
+    skills/productivity/teach: sha256:594fe176db8c84aca8728fe86730f6a6145642e6644044476a5627239298fd36
+    skills/productivity/to-questionnaire: sha256:67e15778edeadcfa20e2b20cc05be8d537c71bfb44701b9b1a79edae5e29a5fe
+    skills/productivity/wait-what: sha256:c7f88b8e5eeaf39b9ee8a6df4a931d3d90b41f994fd21c8add8d3e62c70b6c2a
+    skills/productivity/writing-for-agents: sha256:a683ea029439e87ce3c68e23a5aa08c1095efd6fa713be3024693f7a1f29462d

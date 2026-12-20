@@ -1,0 +1,47 @@
+runtime: claude
+dir: ~/.claude-hearth
+instructions: instructions.md
+settings:
+  model: qwen4-mxfp8
+  env:
+    ANTHROPIC_BASE_URL: http://llm.hearth:8080
+    ANTHROPIC_API_KEY: local-no-auth
+skills:
+- ask-matt
+- code-review
+- codebase-design
+- diagnosing-bugs
+- domain-modeling
+- grill-me
+- grill-with-docs
+- grilling
+- handoff
+- implement
+- implement-spec
+- improve-codebase-architecture
+- loop-me
+- ponytail
+- pr
+- prototype
+- research
+- retro
+- scaffold-exercises
+- setup-matt-pocock-skills
+- setup-pre-commit
+- tdd
+- teach
+- to-questionnaire
+- to-spec
+- to-tickets
+- triage
+- wait-what
+- wayfinder
+- wizard
+- writing-for-agents
+- writing-fragments
+- writing-shape
+t3:
+  enabled: true
+  displayName: Hearth
+  customModels: [qwen4-mxfp8]
+  favorites: [qwen4-mxfp8]
