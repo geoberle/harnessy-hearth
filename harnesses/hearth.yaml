@@ -2,7 +2,7 @@ runtime: claude
 dir: ~/.claude-hearth
 instructions: instructions.md
 settings:
-  model: qwen4-mxfp8
+  model: deepseek-v4.1-flash-stq2.5
   env:
     ANTHROPIC_BASE_URL: http://llm.hearth:8080
     ANTHROPIC_API_KEY: local-no-auth
@@ -43,5 +43,5 @@ skills:
 t3:
   enabled: true
   displayName: Hearth
-  customModels: [qwen4-mxfp8]
-  favorites: [qwen4-mxfp8]
+  customModels: [deepseek-v4.1-flash-stq2.5]
+  favorites: [deepseek-v4.1-flash-stq2.5]
