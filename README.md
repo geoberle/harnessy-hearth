@@ -4,7 +4,7 @@ Hearth is my [Harnessy](https://github.com/geoberle/harnessy) configuration
 for running Claude Code against a local model server. It keeps the profile in
 `~/.claude-hearth` and registers it as **Hearth** in T3 Code.
 
-The [profile](harnesses/hearth.yaml) selects `mistral5-nano-mxfp4` and loads my
+The [profile](harnesses/hearth.yaml) selects `deepseek-v4.1-flash-stq2.5` and loads my
 [engineering instructions](instructions.md) and 33 skills. Harnessy fetches
 [Ponytail](https://github.com/DietrichGebert/ponytail) and 32 of
 [Matt Pocock’s skills](https://github.com/mattpocock/skills) from the
