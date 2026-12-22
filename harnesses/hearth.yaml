@@ -6,6 +6,8 @@ settings:
   env:
     ANTHROPIC_BASE_URL: http://llm.hearth:8080
     ANTHROPIC_API_KEY: local-no-auth
+    # The server's context window (Basalt max-context); Claude Code assumes 1m tokens for a model it does not know.
+    CLAUDE_CODE_MAX_CONTEXT_TOKENS: "262144"
 skills:
 - ask-matt
 - code-review
